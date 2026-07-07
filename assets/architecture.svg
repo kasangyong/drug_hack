@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="'Segoe UI','Malgun Gothic',sans-serif" role="img" aria-label="RefuteRx 아키텍처: 지식그래프 위에서 약물 A 생존, 약물 B 기각">
+  <defs>
+    <marker id="g" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#127B6E"/></marker>
+    <marker id="r" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#C23E26"/></marker>
+    <marker id="a" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#31479E"/></marker>
+  </defs>
+
+  <!-- card background (works on light & dark GitHub themes) -->
+  <rect x="1" y="1" width="898" height="538" rx="16" fill="#FFFFFF" stroke="#E1E7ED"/>
+
+  <!-- title -->
+  <text x="32" y="44" font-size="21" font-weight="800" fill="#1A2430">RefuteRx</text>
+  <text x="150" y="44" font-size="14" fill="#6B7A89">자기반박형 가설 검증 · 희귀질환 약물 재창출</text>
+  <text x="32" y="66" font-size="12.5" fill="#C23E26" font-weight="600">가설을 반박해서, 살아남은 근거 경로만 채택한다</text>
+
+  <!-- surviving path -->
+  <g fill="none" stroke="#127B6E" stroke-width="3" marker-end="url(#g)">
+    <path d="M203,231 L348,214"/><path d="M412,215 L553,235"/><path d="M614,253 L726,300"/>
+  </g>
+  <g font-size="11.5" text-anchor="middle">
+    <text x="272" y="210" fill="#6B7A89">표적억제 <tspan fill="#127B6E" font-weight="700">· 논문 8</tspan></text>
+    <text x="482" y="212" fill="#6B7A89">경로관여 <tspan fill="#127B6E" font-weight="700">· 0.82</tspan></text>
+    <text x="658" y="265" fill="#6B7A89">질병연관 <tspan fill="#127B6E" font-weight="700">· 0.79</tspan></text>
+  </g>
+
+  <!-- ontology is-a -->
+  <path d="M775,265 L775,170" fill="none" stroke="#31479E" stroke-width="2.2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+  <text x="788" y="222" font-size="11" fill="#31479E" font-weight="700">is-a</text>
+
+  <!-- killed path -->
+  <path d="M203,398 L348,408" fill="none" stroke="#C23E26" stroke-width="2.8" marker-end="url(#r)"/>
+  <path d="M411,402 L570,361" fill="none" stroke="#C23E26" stroke-width="2.8" stroke-dasharray="8 6"/>
+  <text x="280" y="432" font-size="11.5" fill="#6B7A89" text-anchor="middle">표적결합 <tspan fill="#C23E26" font-weight="700">· 확인</tspan></text>
+  <g transform="translate(585,355)"><circle r="16" fill="#FAEAE5" stroke="#C23E26" stroke-width="2.4"/><path d="M-5.5,-5.5 L5.5,5.5 M5.5,-5.5 L-5.5,5.5" stroke="#C23E26" stroke-width="2.8" stroke-linecap="round"/></g>
+  <text x="585" y="391" font-size="11.5" fill="#C23E26" font-weight="700" text-anchor="middle">모순: 작용방향 상충 → 기각</text>
+
+  <!-- nodes -->
+  <circle cx="165" cy="235" r="40" fill="#E5F1EF" stroke="#127B6E" stroke-width="3"/>
+  <text x="165" y="231" text-anchor="middle" font-size="15" font-weight="800" fill="#127B6E">약물 A</text>
+  <text x="165" y="249" text-anchor="middle" font-size="10.5" fill="#127B6E">재창출 후보</text>
+  <g transform="translate(194,208)"><circle r="12" fill="#127B6E"/><path d="M-5,0 L-1.5,3.5 L5.5,-3.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+
+  <circle cx="380" cy="210" r="33" fill="#EEF2F5" stroke="#546376" stroke-width="2.4"/>
+  <text x="380" y="207" text-anchor="middle" font-size="12.5" font-weight="700" fill="#546376">표적</text>
+  <text x="380" y="223" text-anchor="middle" font-size="9.5" fill="#6B7A89">단백질</text>
+
+  <circle cx="585" cy="240" r="33" fill="#EEF2F5" stroke="#546376" stroke-width="2.4"/>
+  <text x="585" y="237" text-anchor="middle" font-size="12.5" font-weight="700" fill="#546376">경로</text>
+  <text x="585" y="253" text-anchor="middle" font-size="9.5" fill="#6B7A89">pathway</text>
+
+  <circle cx="775" cy="330" r="48" fill="#FFFFFF" stroke="#1A2430" stroke-width="3.2"/>
+  <text x="775" y="325" text-anchor="middle" font-size="15" font-weight="800" fill="#1A2430">희귀질환</text>
+  <text x="775" y="343" text-anchor="middle" font-size="10" fill="#6B7A89">타겟 적응증</text>
+
+  <circle cx="775" cy="142" r="28" fill="#EAEDF8" stroke="#31479E" stroke-width="2.2" stroke-dasharray="5 4"/>
+  <text x="775" y="138" text-anchor="middle" font-size="10.5" font-weight="700" fill="#31479E">상위</text>
+  <text x="775" y="152" text-anchor="middle" font-size="10.5" font-weight="700" fill="#31479E">질병군</text>
+
+  <g opacity="0.72">
+    <circle cx="165" cy="405" r="40" fill="#FAEAE5" stroke="#C23E26" stroke-width="3"/>
+    <text x="165" y="401" text-anchor="middle" font-size="15" font-weight="800" fill="#C23E26" text-decoration="line-through">약물 B</text>
+    <text x="165" y="419" text-anchor="middle" font-size="10.5" fill="#C23E26">재창출 후보</text>
+  </g>
+  <g transform="translate(194,378)"><circle r="12" fill="#C23E26"/><path d="M-4.5,-4.5 L4.5,4.5 M4.5,-4.5 L-4.5,4.5" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></g>
+
+  <circle cx="380" cy="420" r="33" fill="#EEF2F5" stroke="#546376" stroke-width="2.4"/>
+  <text x="380" y="417" text-anchor="middle" font-size="12.5" font-weight="700" fill="#546376">표적</text>
+  <text x="380" y="433" text-anchor="middle" font-size="9.5" fill="#6B7A89">단백질</text>
+
+  <!-- legend -->
+  <g font-size="11.5" fill="#6B7A89">
+    <line x1="32" y1="500" x2="56" y2="500" stroke="#127B6E" stroke-width="3"/><text x="62" y="504">생존 근거 경로</text>
+    <line x1="180" y1="500" x2="204" y2="500" stroke="#C23E26" stroke-width="3" stroke-dasharray="6 4"/><text x="210" y="504">반박으로 기각</text>
+    <line x1="320" y1="500" x2="344" y2="500" stroke="#31479E" stroke-width="3" stroke-dasharray="6 4"/><text x="350" y="504">온톨로지 확장(is-a)</text>
+  </g>
+</svg>
